@@ -2,7 +2,7 @@
 
 # Israa Tarbaghia
 
-I design and build websites and web apps for organisations across Libya, from a national development foundation to my own college. I'm an ERP Implementation Specialist at Hemfa in Tripoli, a Board Member and Technical Solutions & Services Lead at Prospire Foundation, I build websites as a freelancer, and I'm studying for a BSc in Cybersecurity at IMU-CMT.
+I design and build websites and web apps for organisations across Libya, from a national development foundation to my own college. I'm an ERP Implementation Specialist at Hemfa in Tripoli, Technical Solutions & Services Lead at Prospire Foundation, I build websites as a freelancer, and I'm studying for a BSc in Cybersecurity at IMU-CMT.
 
 **Portfolio:** [israairtirt.github.io](https://israairtirt.github.io/)
 
@@ -27,7 +27,7 @@ Source code is private.
 
 - **Web and mobile:** HTML, CSS, JavaScript, React, Next.js, TypeScript, Flutter, Node.js, Express, right-to-left layouts, GSAP, three.js
 - **Back end and ERP:** Odoo 19 implementation, Python, PostgreSQL, SQLite, C# / .NET, Docker, Nginx
-- **Security:** ISO/IEC 27001:2022 Lead Auditor, risk assessment, network design, secure coding
+- **Security:** ISO/IEC 27001:2022 Lead Auditor, Red Team \| Offensive CyberSecurity (ETA Coding), risk assessment, network design, secure coding
 
 ## Get in touch
 
