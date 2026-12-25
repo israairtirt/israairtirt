@@ -10,9 +10,9 @@ I design and build websites and web apps for organisations across Libya, from a 
 
 | Project | What it is |
 |---|---|
-| [Ziad Jobs](https://israairtirt.github.io/ziadjobs/) | Arabic-first job board for Libya: apply by WhatsApp or email, an AI-assisted CV builder and a staff dashboard (React, Node.js, PostgreSQL) |
+| [Ziad Jobs](https://ziadjobs.ly/) | Arabic-first job board for Libya: apply by WhatsApp or email, an AI-assisted CV builder and a staff dashboard (React, Node.js, PostgreSQL) |
 | [ChooseANest](https://israairtirt.github.io/chooseanest/) | Booking marketplace for furnished homes in Spain, in English, Spanish and Arabic (Next.js, PostgreSQL) |
-| [Prospire Foundation](https://israairtirt.github.io/prospire-website/) | Website for a Libyan development foundation, with an interactive map of its national network and Ctrl+K search |
+| [Prospire Foundation](https://prospire.ly/) | Website for a Libyan development foundation, with an interactive map of its national network and Ctrl+K search |
 | [EJADA](https://ejada.org/) | Six-page site for an HR, training and recruitment consultancy in Tripoli and Cairo, with GSAP motion |
 | [IMU-CMT College](https://israairtirt.github.io/imu-website/) | Website for IMU College of Management & Technology, opening on a three.js model of the campus |
 | [Beati](https://beati.onrender.com/) | Environmental app for Libya: Flutter (Android, iOS, web), a Node.js API, PostgreSQL and an AI assistant |
