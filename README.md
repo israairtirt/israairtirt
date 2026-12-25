@@ -15,7 +15,7 @@ I design and build websites and web apps for organisations across Libya, from a 
 | [Prospire Foundation](https://prospire.ly/) | Website for a Libyan development foundation, with an interactive map of its national network and Ctrl+K search |
 | [EJADA](https://ejada.org/) | Six-page site for an HR, training and recruitment consultancy in Tripoli and Cairo, with GSAP motion |
 | [IMU-CMT College](https://israairtirt.github.io/imu-website/) | Website for IMU College of Management & Technology, opening on a three.js model of the campus |
-| [Beati](https://beati.onrender.com/) | Environmental app for Libya: Flutter (Android, iOS, web), a Node.js API, PostgreSQL and an AI assistant |
+| [Beati](https://beati.onrender.com/) | Environmental app for Libya: a Laravel API, one Flutter app for web, Android and iOS, PostgreSQL and an AI assistant |
 | [PhishGuard](https://israairtirt.github.io/phishguard/) | Phishing-awareness training for small businesses, with red-flag feedback and a team dashboard |
 | [Freelance Platform](https://israairtirt.github.io/freelance-platform/) | Marketplace where clients post projects and freelancers bid, hire and review |
 
@@ -25,7 +25,7 @@ Source code is private.
 
 ## What I work with
 
-- **Web and mobile:** HTML, CSS, JavaScript, React, Next.js, TypeScript, Flutter, Node.js, Express, right-to-left layouts, GSAP, three.js
+- **Web and mobile:** HTML, CSS, JavaScript, React, Next.js, TypeScript, Flutter, Laravel, PHP, Node.js, Express, right-to-left layouts, GSAP, three.js
 - **Back end and ERP:** Odoo 19 implementation, Python, PostgreSQL, SQLite, C# / .NET, Docker, Nginx
 - **Security:** ISO/IEC 27001:2022 Lead Auditor, Red Team \| Offensive CyberSecurity (ETA Coding), risk assessment, network design, secure coding
 
