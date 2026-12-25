@@ -10,8 +10,10 @@ I design and build websites and web apps for organisations across Libya, from a 
 
 | Project | What it is |
 |---|---|
+| [Ziad Jobs](https://israairtirt.github.io/ziadjobs/) | Arabic-first job board for Libya: apply by WhatsApp or email, an AI-assisted CV builder and a staff dashboard (React, Node.js, PostgreSQL) |
+| [ChooseANest](https://israairtirt.github.io/chooseanest/) | Booking marketplace for furnished homes in Spain, in English, Spanish and Arabic (Next.js, PostgreSQL) |
 | [Prospire Foundation](https://israairtirt.github.io/prospire-website/) | Website for a Libyan development foundation, with an interactive map of its national network and Ctrl+K search |
-| [EJADA](https://israairtirt.github.io/ejada/) | Six-page site for an HR, training and recruitment consultancy in Tripoli and Cairo, with GSAP motion |
+| [EJADA](https://ejada.org/) | Six-page site for an HR, training and recruitment consultancy in Tripoli and Cairo, with GSAP motion |
 | [IMU-CMT College](https://israairtirt.github.io/imu-website/) | Website for IMU College of Management & Technology, opening on a three.js model of the campus |
 | [Beati](https://beati.onrender.com/) | Environmental app for Libya: Flutter (Android, iOS, web), a Node.js API, PostgreSQL and an AI assistant |
 | [PhishGuard](https://israairtirt.github.io/phishguard/) | Phishing-awareness training for small businesses, with red-flag feedback and a team dashboard |
@@ -23,7 +25,7 @@ Source code is private.
 
 ## What I work with
 
-- **Web and mobile:** HTML, CSS, JavaScript, React, TypeScript, Flutter, Node.js, Express, right-to-left layouts, GSAP, three.js
+- **Web and mobile:** HTML, CSS, JavaScript, React, Next.js, TypeScript, Flutter, Node.js, Express, right-to-left layouts, GSAP, three.js
 - **Back end and ERP:** Odoo 19 implementation, Python, PostgreSQL, SQLite, C# / .NET, Docker, Nginx
 - **Security:** ISO/IEC 27001:2022 Lead Auditor, risk assessment, network design, secure coding
 
